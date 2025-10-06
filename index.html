@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <!-- CSS Assignment: Enhanced Resume Website -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Neel Patel - Digital Marketing Creator</title>
+    <!-- Load Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Configure Tailwind for custom colors and fonts (fulfills the font/color requirement) -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'primary-accent': '#007BFF', // Vibrant Blue for primary elements
+                        'accent-orange': '#FF7F50', // Coral/Orange for highlights
+                        'bg-light': '#F4F7F9', // Very Light Gray Background
+                        'text-dark': '#333333',
+                    },
+                    fontFamily: {
+                        // Using 'Poppins' for a modern, professional yet creative feel
+                        sans: ['Inter', 'sans-serif'], 
+                        serif: ['Poppins', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+    <!-- Load Inter (sans) and Poppins (serif/headings) Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        /* Custom scrollbar for aesthetic appeal */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #aaa;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #888;
+        }
+        /* Custom card style to apply consistent shadows and padding */
+        .resume-card {
+            /* Element Selector used for styling: .resume-card */
+            @apply bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition duration-300 border border-gray-100;
+        }
+        /* Style for the skill tags */
+        .skill-tag {
+            /* Class Selector used for styling: .skill-tag */
+            @apply bg-primary-accent text-white text-sm px-4 py-1 rounded-full font-medium hover:bg-accent-orange transition duration-300;
+        }
+    </style>
+</head>
+<body class="bg-bg-light font-sans text-text-dark antialiased">
+
+    <!-- 1. Header & Navigation Bar (Uses Flexbox and Positioning) -->
+    <header class="sticky top-0 z-50 bg-white shadow-md">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3">
+            <!-- Flexbox used to align logo and links -->
+            <div class="flex justify-between items-center">
+                <a href="#top" class="text-2xl font-serif font-bold text-primary-accent transition">NEEL PATEL</a>
+                <!-- Navigation Links (Using Flexbox for spacing) -->
+                <div class="space-x-4 flex">
+                    <a href="#about" class="text-text-dark hover:text-primary-accent transition p-2 rounded-md">About</a>
+                    <a href="#experience" class="text-text-dark hover:text-primary-accent transition p-2 rounded-md">Experience</a>
+                    <a href="#skills" class="text-text-dark hover:text-primary-accent transition p-2 rounded-md">Skills</a>
+                    <a href="#contact" class="text-text-dark hover:text-primary-accent transition p-2 rounded-md">Contact</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-10 space-y-16">
+
+        <!-- 2. Hero/About Section with Photo and Contact Info (Uses Flexbox for alignment) -->
+        <section id="about" class="pt-10 pb-16 bg-white rounded-xl shadow-xl p-8 lg:flex lg:items-start lg:space-x-8">
+            
+            <!-- Photo (Added your photo here) -->
+            <div class="flex-shrink-0 mb-6 lg:mb-0 lg:w-48 text-center">
+                <!-- *** IMAGE SOURCE UPDATED TO EXTERNAL URL *** -->
+                <img src="https://media.licdn.com/dms/image/v2/D4D03AQE4Xwz-8Sqh7g/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1729691336787?e=1762387200&v=beta&t=pahrXCIQpqsSt6xdShNnuac-yTeVi2VxIl-_y42_4rU" 
+                     alt="Neel Patel Profile Photo" 
+                     class="w-32 h-32 lg:w-48 lg:h-48 rounded-full object-cover mx-auto ring-4 ring-primary-accent/50"
+                     onerror="this.onerror=null; this.src='https://placehold.co/192x192/007BFF/ffffff?text=NP'">
+                <div class="mt-4">
+                    <h2 class="text-3xl font-serif font-extrabold text-text-dark">NEEL PATEL</h2>
+                    <p class="text-primary-accent text-lg font-semibold">Digital Marketing Creator</p>
+                </div>
+            </div>
+            
+            <!-- About Me and Contact Details -->
+            <div class="flex-grow space-y-6">
+                
+                <!-- About Me Section -->
+                <article>
+                    <h3 class="text-2xl font-serif font-bold text-primary-accent border-b-2 border-accent-orange pb-1 mb-3">About Me</h3>
+                    <p class="text-lg text-gray-600">
+                        Dynamic and results-driven Digital Marketing enthusiast with **2 years of hands-on experience** in social media management, graphic design, and performance marketing. Currently building a digital marketing agency and developing a global dropshipping venture. Skilled in creating impactful digital campaigns, managing social media presence, and designing visual content that drives engagement. Passionate about optimizing processes and delivering measurable results.
+                    </p>
+                </article>
+
+                <!-- Contact & Location (Uses Flexbox for clean layout) -->
+                <div id="contact" class="flex flex-wrap gap-4 text-sm text-gray-600">
+                    <div class="flex items-center space-x-2">
+                        <span>📧</span> <a href="mailto:neel.patel24@iimb.ac.in" class="hover:text-accent-orange">neel.patel24@iimb.ac.in</a>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <span>📱</span> <span>+91 81410 85418</span>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <span>📍</span> <span>Bangalore, Karnataka, India</span>
+                    </div>
+                    <div class="flex items-center space-x-2">
+                        <span>🔗</span> <a href="#" class="hover:text-accent-orange">LinkedIn Profile</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Main Content - Experience & Skills (Two-Column Layout using CSS Grid) -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+
+            <!-- Left Column: Experience (lg:col-span-2 uses CSS Grid for main layout) -->
+            <div id="experience" class="lg:col-span-2 space-y-8">
+                <h2 class="text-3xl font-serif font-bold text-text-dark border-b-4 border-primary-accent pb-2">Professional Experience</h2>
+
+                <!-- Experience Card 1 -->
+                <article class="resume-card">
+                    <h3 class="text-2xl font-bold text-primary-accent">Content & Social Media Admin</h3>
+                    <p class="text-accent-orange font-semibold mb-2">The Leaders Hive | (6-month contract - Present)</p>
+                    <ul class="list-disc ml-6 space-y-2 text-gray-600">
+                        <li>Managed all social media pages, creating and posting Instagram content and reels.</li>
+                        <li>Designed client presentations and job posts, leading all digital marketing initiatives independently.</li>
+                        <li>Oversaw content strategy and engagement, boosting online presence effectively.</li>
+                    </ul>
+                </article>
+
+                <!-- Experience Card 2 -->
+                <article class="resume-card">
+                    <h3 class="text-2xl font-bold text-primary-accent">Graphic Design & Social Media Intern</h3>
+                    <p class="text-accent-orange font-semibold mb-2">Meenal Khokher | (2 months)</p>
+                    <ul class="list-disc ml-6 space-y-2 text-gray-600">
+                        <li>Designed brand logo and visual identity.</li>
+                        <li>Arranged photoshoots and edited all images for social media campaigns.</li>
+                        <li>Managed client-facing digital content and optimized posts for engagement.</li>
+                    </ul>
+                </article>
+            </div>
+
+            <!-- Right Column: Skills & Education (lg:col-span-1) -->
+            <div class="space-y-12">
+                
+                <!-- Skills Section -->
+                <section id="skills" class="space-y-4">
+                    <h2 class="text-3xl font-serif font-bold text-text-dark border-b-4 border-primary-accent pb-2">Core Skills</h2>
+                    <div class="resume-card">
+                        <h4 class="text-xl font-semibold mb-3 text-text-dark">Marketing & Design</h4>
+                        <!-- Flexbox used for skill list wrapping -->
+                        <div class="flex flex-wrap gap-2">
+                            <span class="skill-tag">Social Media Management</span>
+                            <span class="skill-tag">Graphic Design</span>
+                            <span class="skill-tag">Performance Marketing</span>
+                            <span class="skill-tag">Digital Strategy</span>
+                            <span class="skill-tag">Digital Presence Mgmt</span>
+                            <span class="skill-tag">Presentation Design</span>
+                        </div>
+                    </div>
+                    
+                    <h4 class="text-xl font-semibold mt-6 mb-3 text-text-dark">Certifications</h4>
+                    <div class="resume-card">
+                        <ul class="list-disc ml-6 space-y-1 text-gray-600">
+                            <li>Business Management - UNICEF</li>
+                            <li>AI Tools Learning - BE10x</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Education Section -->
+                <section id="education" class="space-y-4">
+                    <h2 class="text-3xl font-serif font-bold text-text-dark border-b-4 border-primary-accent pb-2">Education Background</h2>
+                    <div class="resume-card">
+                        <h4 class="text-xl font-bold text-primary-accent">BBA in Digital Business & Entrepreneurship</h4>
+                        <p class="text-gray-600">Indian Institute of Management, Bangalore | 2024-2027</p>
+                    </div>
+                    <div class="resume-card">
+                        <h4 class="text-xl font-bold text-primary-accent">Higher Secondary Education</h4>
+                        <p class="text-gray-600">Mount Litera Zee School | Completed in 2024</p>
+                    </div>
+                </section>
+            </div>
+        </div>
+        
+        <!-- 4. Leadership & Achievements Section -->
+        <section id="achievements" class="py-10">
+            <h2 class="text-3xl font-serif font-bold text-text-dark border-b-4 border-primary-accent pb-2 mb-8">Leadership & Achievements</h2>
+            
+            <div class="resume-card">
+                <ul class="list-disc ml-6 space-y-3 text-lg text-gray-600">
+                    <li>**School Captain & House Captain:** Led student activities and managed events successfully, demonstrating strong organizational and leadership skills.</li>
+                    <li>**Entrepreneurial Ventures:** Proactively building a personal digital marketing agency and exploring global dropshipping opportunities.</li>
+                    <li>**Organizational Skills:** Possess strong project management and organizational skills with a keen eye for detail, critical for digital campaign execution.</li>
+                </ul>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="text-center py-6 text-gray-600 border-t border-gray-300 mt-10 bg-white">
+        <p class="text-sm">&copy; 2025 Neel Patel. Digital Marketing Creator.</p>
+    </footer>
+
+</body>
+</html>
